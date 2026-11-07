@@ -4,7 +4,7 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## General/Defs (#def #web)
+## General/Defs ( #def #web)
 
 - [[General/Defs/API]] — Application Programming Interface: standardized shared boundary for program communication
 - [[General/Defs/Body]] — Data following Header in transmissions (user data)
@@ -29,7 +29,7 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## General/General theory (#theory #prog-lang)
+## General/General theory ( #theory #prog-lang)
 
 - [[General/General theory/Compiler & Intepreter]] — Interpreter (slower, needs translator) vs Compiler (faster, produces .exe, architecture-specific); C compile pipeline: Editor → Pre-processor → Compiler → Assembler → Linker
 - [[General/General theory/Machine Code Exec]] — FDE cycle: FETCH (PC→IR, PC+=instr size) → DECODE (IR→activate ALU/CU registers) → EXECUTE (control signals to functional units); max 2 args per op; ops on registers → need load/store
@@ -38,7 +38,7 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## General/Tools (#tool)
+## General/Tools ( #tool)
 
 - [[General/Tools/VSC]] — Shortcuts (cursor, view, lines, search, refactor, navigation, run, terminal), settings (format on save, linked editing, terminal cwd), extensions (GitLens, Live Server, SonarQube, Bookmarks, Find It Faster)
 - [[General/Tools/Intellij]] — Shortcuts, settings (Maven home/JRE), extensions (SonarQube, VSCode Keymap, Copilot)
@@ -48,13 +48,13 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## Web
+## Web ( #web)
 
 - [[Web/General (MOC)]] — Map of Content for Web topic
 
 ---
 
-## Spring/Init (#spring)
+## Spring/Init ( #spring)
 
 - [[Spring/Init/Basic Structure]] — Project coords (group, artifact, name, package), packaging (jar/war), default files, package by layer vs feature
 - [[Spring/Init/@ComponentScan]] — Triggers scan of current package & sub-packages for @Component, @Service, @Repository, @Controller to register as Beans
@@ -64,16 +64,16 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## Spring/Features (#spring)
+## Spring/SB Features ( #spring)
 
-- [[Spring/Features/Beans]] — Bean = obj managed by Spring; config via @Configuration+@Bean (3rd party) or stereotypes @Component/@Service/@Repository/@Controller; injection: constructor/field/setter; scopes: singleton/prototype/request/session/application/websocket
-- [[Spring/Features/Core features]] — IoC Container (ApplicationContext manages Bean lifecycle), AOP (cross-cutting concerns), DAF support, Spring MVC (DispatcherServlet → HandlerMapping → HandlerAdapter → Controller → ViewResolver/MessageConverter), Embedded Tomcat (tomcat-embed-core via spring-boot-starter-web)
-- [[Spring/Features/Env Bean & Profiles]] — Environment abstraction: profiles (dev/prod), property resolution from config/CLI/env; profile activation: programmatic, config, CLI, env var; auto-loads application-{profile}.yml
-- [[Spring/Features/Props Management]] — Read at runtime: @Value on field/class, @ConfigurationProperties for prefix mapping; sources: application.yml, application-{profile}.yml, @PropertySource
+- [[Spring/SB Features/Beans]] — Bean = obj managed by Spring; config via @Configuration+@Bean (3rd party) or stereotypes @Component/@Service/@Repository/@Controller; injection: constructor/field/setter; scopes: singleton/prototype/request/session/application/websocket
+- [[Spring/SB Features/Core features]] — IoC Container (ApplicationContext manages Bean lifecycle), AOP (cross-cutting concerns), DAF support, Spring MVC (DispatcherServlet → HandlerMapping → HandlerAdapter → Controller → ViewResolver/MessageConverter), Embedded Tomcat (tomcat-embed-core via spring-boot-starter-web)
+- [[Spring/SB Features/Env Bean & Profiles]] — Environment abstraction: profiles (dev/prod), property resolution from config/CLI/env; profile activation: programmatic, config, CLI, env var; auto-loads application-{profile}.yml
+- [[Spring/SB Features/Props Management]] — Read at runtime: @Value on field/class, @ConfigurationProperties for prefix mapping; sources: application.yml, application-{profile}.yml, @PropertySource
 
 ---
 
-## Spring/Security Config (#spring #security)
+## Spring/Security Config ( #spring)
 
 - [[Spring/Security Config/@EnableWebSecurity]] — Disables auto-configured security, enables custom SecurityFilterChain beans; imports WebSecurityConfiguration (FilterChainProxy), HttpSecurityConfiguration (HttpSecurity bean), AuthenticationConfiguration (AuthenticationManager)
 - [[Spring/Security Config/HttpSecurity]] — Builder DSL for SecurityFilterChain; each method configures/modifies/filters; order of methods ≠ filter order
@@ -84,7 +84,7 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## Spring/Maven (#spring #maven)
+## Spring/Maven ( #spring #maven)
 
 - [[Spring/Maven/Pom.xml]] — Project Object Model: coordinates, parent, dependencies, dependencyManagement, build (plugins, pluginManagement, filters, extensions), profiles
 - [[Spring/Maven/Mvn Dependencies]] — Transitive deps (mediation: nearest wins; management: version defaults), scopes (compile/provided/runtime/test/system/import), BOM import pattern
@@ -95,7 +95,7 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## Spring
+## Spring ( #spring)
 
 - [[Spring/Spring REST]] — (empty)
 - [[Spring/Swagger Config]] — OpenAPI config: @Configuration + @Bean @Primary OpenAPI customOpenAPI() with Info, SecurityScheme (JWT bearer), global SecurityRequirement, Components with securitySchemes
@@ -104,4 +104,4 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ## Tags Index
 
-#def #web #theory #prog-lang #tool #spring #maven #security
+#def #web #theory #prog-lang #tool #spring #maven

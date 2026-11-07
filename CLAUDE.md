@@ -64,6 +64,7 @@ Note content starts here. Use [[wiki-links]] for cross-refs.
 - Organized by category (folder) → tag → page
 - Each entry: `- [[Page]] — one-line summary`
 - Update on every ingest/query that creates new pages
+- **Title format:** space between `(` and first tag: `## Spring/SB Features ( #spring)` not `## Spring/SB Features (#spring)` — required for Obsidian link rendering
 
 ## Ingest Workflow
 1. Read new source
