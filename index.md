@@ -9,7 +9,8 @@ Catalog of all wiki pages. Organized by folder → tag.
 - [[General/Defs/API]] — Application Programming Interface: standardized shared boundary for program communication
 - [[General/Defs/Body]] — Data following Header in transmissions (user data)
 - [[General/Defs/Browser]] — App for finding, accessing, displaying internet content
-- [[General/Defs/Client]] — (stub)
+- [[General/Defs/Client]] — Program that send requests.
+- [[General/Defs/DBMS]] — Database Management System: create, store, organize, query, protect data; sits between apps/users and raw data files
 - [[General/Defs/DNS]] — Domain Name System: servers mapping FQDN → IP with caching
 - [[General/Defs/DHCP]] — Dynamic Host Configuration Protocol: assigns IP on boot/expiry, provides DNS & gateway
 - [[General/Defs/Header]] — Supplemental data at start of stored/transmitted block
@@ -17,6 +18,9 @@ Catalog of all wiki pages. Organized by folder → tag.
 - [[General/Defs/HTTP Methods]] — GET/POST/PUT/PATCH/DELETE/OPTIONS/HEAD meanings
 - [[General/Defs/IP]] — Internet Protocol: uses routers & IP addresses, header carries source/dest IP + fragments
 - [[General/Defs/IP address]] — Unique network identifier (IPv4 `#.#.#.#`), with port `#.#.#.#:#`
+- [[General/Defs/Java Specification]] — Formal document define rules for feature/API; say what must exist and how behave; no code implementation
+- [[General/Defs/Mvn plugin]] — Maven plugin: adds goals/tasks to build lifecycle
+- [[General/Defs/Mvn goal]] — Maven goal: single executable task within a plugin (e.g., `compile`, `test`, `package`)
 - [[General/Defs/Port]] — Numeric service identifier (80=HTTP, 443=HTTPS, 53=DNS, 25=mail)
 - [[General/Defs/REST]] — Representational State Transfer: 6 constraints (client-server, stateless, cacheable, uniform interface, layered, code on demand)
 - [[General/Defs/Router]] — Server routing traffic via software
@@ -24,8 +28,6 @@ Catalog of all wiki pages. Organized by folder → tag.
 - [[General/Defs/TCP]] — Transmission Control Protocol: guarantees delivery order & correct program via Port
 - [[General/Defs/URL]] — Uniform Resource Locator: protocol, host, domain, TLD, path breakdown
 - [[General/Defs/Classpath]] — Java classpath: paths where JVM finds classes/resources at runtime
-- [[General/Defs/Mvn plugin]] — Maven plugin: adds goals/tasks to build lifecycle
-- [[General/Defs/Mvn goal]] — Maven goal: single executable task within a plugin (e.g., `compile`, `test`, `package`)
 
 ---
 
@@ -45,12 +47,15 @@ Catalog of all wiki pages. Organized by folder → tag.
 - [[General/Tools/Claude Chat & Code]] — Chat: projects, artifacts, skills, MCP; Code: modes (standard/accept edits/plan), commands (/model, /context, /compact, /clear, /init, /mcp, /plugin, /skills, /tasks, /agents), token efficiency tips, review options
 - [[General/Tools/Git & Github]] — Auth (HTTPS OAuth/SSH ed25519), cmds (init/add/commit/log/checkout/config/remote/clone/fetch/push/pull), aliases
 - [[General/Tools/Copilot]] — Chat/agent types (local/cli/cloud/Claude), model selection (OpenRouter), .github/ (hooks, prompts, instructions, workflows, agents, skills), commands (/explain, /fix, /tests, /doc, /model, /compact, /clear, /init, /plugins, /skills, /agents), context vars (#file, #codebase), participants (@...)
+- [[General/Tools/PostgreSQL]] — Software both a [[Server]] and a relational [[DBMS]]; RDBMS = manage relational data; Server = background process, listen on port; JDBC driver org.postgresql.Driver; URL jdbc:postgresql://host:port/dbname
 
 ---
 
-## Web ( #web)
+## Java ( #java #db)
 
-- [[Web/General (MOC)]] — Map of Content for Web topic
+- [[Java/JDBC]] — Java Database Connectivity: low-level standard Java APIs in JDK module `java.sql`; contains DataSource class; DB-specific driver impl; URL format jdbc:db-type://host:port/dbname; core types Connection, PreparedStatement, ResultSet, DataSource
+- [[Java/DataSource]] — Java object provides/manages DB connections (javax.sql package in java.sql module); pooling via HikariCP (default max 10, borrow→use→return); Spring Boot default pool, auto-used; configured via spring.datasource.\*
+- [[Java/JPA]] — Jakarta Persistence API: Java Specification for ORM (objects ↔ tables); package jakarta.persistence; key annotations @Entity, @Id, @GeneratedValue; no-arg constructor + getters/setters; removes manual connection/SQL/ResultSet mapping; uses Hibernate impl; Spring Data JPA removes DAO boilerplate
 
 ---
 
@@ -64,12 +69,20 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## Spring/SB Features ( #spring)
+## Spring/Springboot Features ( #spring)
 
-- [[Spring/SB Features/Beans]] — Bean = obj managed by Spring; config via @Configuration+@Bean (3rd party) or stereotypes @Component/@Service/@Repository/@Controller; injection: constructor/field/setter; scopes: singleton/prototype/request/session/application/websocket
-- [[Spring/SB Features/Core features]] — IoC Container (ApplicationContext manages Bean lifecycle), AOP (cross-cutting concerns), DAF support, Spring MVC (DispatcherServlet → HandlerMapping → HandlerAdapter → Controller → ViewResolver/MessageConverter), Embedded Tomcat (tomcat-embed-core via spring-boot-starter-web)
-- [[Spring/SB Features/Env Bean & Profiles]] — Environment abstraction: profiles (dev/prod), property resolution from config/CLI/env; profile activation: programmatic, config, CLI, env var; auto-loads application-{profile}.yml
-- [[Spring/SB Features/Props Management]] — Read at runtime: @Value on field/class, @ConfigurationProperties for prefix mapping; sources: application.yml, application-{profile}.yml, @PropertySource
+- [[Spring/Springboot Features/Beans]] — Bean = obj managed by Spring; config via @Configuration+@Bean (3rd party) or stereotypes @Component/@Service/@Repository/@Controller; injection: constructor/field/setter; scopes: singleton/prototype/request/session/application/websocket
+- [[Spring/Springboot Features/Core features]] — IoC Container (ApplicationContext manages Bean lifecycle), AOP (cross-cutting concerns), DAF support, Spring MVC (DispatcherServlet → HandlerMapping → HandlerAdapter → Controller → ViewResolver/MessageConverter), Embedded Tomcat (tomcat-embed-core via spring-boot-starter-web)
+- [[Spring/Springboot Features/Env Bean & Profiles]] — Environment abstraction: profiles (dev/prod), property resolution from config/CLI/env; profile activation: programmatic, config, CLI, env var; auto-loads application-{profile}.yml
+- [[Spring/Springboot Features/Props Management]] — Read at runtime: @Value on field/class, @ConfigurationProperties for prefix mapping; sources: application.yml, application-{profile}.yml, @PropertySource
+
+---
+
+## Spring ( #spring)
+
+- [[Spring/Spring Data JPA]] — Spring layer on JPA/Hibernate; write Repository interface only, Spring generate impl at runtime (proxy); free methods findAll/findById/save/deleteById/count; custom queries via @Query or method name; dependency spring-boot-starter-data-jpa + org.postgresql:postgresql; flow: Service → Repository → Hibernate → JDBC → DataSource/HikariCP → PostgreSQL; auto-config: DataSourceAutoConfiguration → HibernateJpaAutoConfiguration → JpaRepositoriesAutoConfiguration; ddl-auto modes (none/validate/update/create/create-drop); show-sql=true
+- [[Spring/Spring REST]] — (empty)
+- [[Spring/Swagger Config]] — OpenAPI config: @Configuration + @Bean @Primary OpenAPI customOpenAPI() with Info, SecurityScheme (JWT bearer), global SecurityRequirement, Components with securitySchemes
 
 ---
 
@@ -95,13 +108,6 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
-## Spring ( #spring)
-
-- [[Spring/Spring REST]] — (empty)
-- [[Spring/Swagger Config]] — OpenAPI config: @Configuration + @Bean @Primary OpenAPI customOpenAPI() with Info, SecurityScheme (JWT bearer), global SecurityRequirement, Components with securitySchemes
-
----
-
 ## Tags Index
 
-#def #web #theory #prog-lang #tool #spring #maven
+#def #web #theory #prog-lang #tool #spring #maven #java #db
