@@ -1,4 +1,4 @@
-#tools #copilot
+#tools #copilot #ai
 ## Info
 
 - Can choose VSC chat/agent type (where it runs): local, Copilot cli, cloud, Claude

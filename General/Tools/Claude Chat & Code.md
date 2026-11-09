@@ -1,10 +1,10 @@
-#tools #claude
+#tools #claude #ai
 ## CHAT
 ### Info
 - project = folder of chats to keep context
 - artifact = generated output (ex: code, docs) with interface on chat's side (can build my own)
 - skill = .md file with instructions = reuseable and improved prompt/function
-- mcp: connect to google drive, calendar, … to ask info
+- [[mcp server]]: connect to google drive, calendar, … to ask info
 - prompt "anatomy" =
 	1. task, 
 	2. files, 
@@ -27,7 +27,7 @@
 	- /compact -> compact current context
 	- /clear -> clean tokens and start new chat
 	- /init -> CLAUDE.md describes the project and it's read at chat start
-	- /mcp -> added mcp list (ex: Google, Notion, GitHub, DBHub, …), disconnect useless ones since load in the context = worthless tokens -> related cli are better
+	- /mcp -> list of added [[MCP Server|mcps]] (ex: Google, Notion, GitHub, DBHub, …), disconnect useless ones since load in the context = worthless tokens -> related cli are better
 	- /plugin -> marketplaces tab to add one -> search skill/plugin (ex: frontend-design, context7, playwright, superpowers, caveman, …)
 	- /skills -> list of available skills (.md file)
 	- /tasks -> show background tasks (blocking processes put there automatically when Claude start them, ex: server) -> "K" to kill
@@ -40,7 +40,7 @@
 - store preferences of the project in '~/.claude/projects/{project-hash}/…'
 
 ### Token efficiency
-- disconnect useless mcps since load defs in the context -> related cli are better
+- disconnect useless mcps since load defs in the context -> related cli cmds are better
 - plan mode before real task + in CLAUDE.md "no changes until 95% sure otherwise ask"
 - lean CLAUDE.md like an index + stable decisions not conversation + context helping rules (offload decision-making from prompt to CLAUDE.md config)
 	==## Applied learning.
