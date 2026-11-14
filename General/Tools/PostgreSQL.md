@@ -6,3 +6,14 @@ Software which is ==both a [[Server]] and a relational [[DBMS]]==
 
 Its [[JDBC]] Driver: `org.postgresql.Driver` from `org.postgresql:postgresql` jar (runtime scope).
 Its JDBC URL: `jdbc:postgresql://host:port/dbname`
+## psql
+
+PostgreSQL command-line client: connect to Postgres DB, run SQL and see results in terminal.
+Syntax: `psql -U user -d db` to connect, w/ `-f queries.sql` to exec query directly.
+`
+Useful commands inside psql:
+- `\l` list databases
+- `\c dbname` switch database
+- `\dt` list tables
+- `\d tablename` show table structure
+- `\q` quit

@@ -14,5 +14,5 @@ https://www.youtube.com/watch?v=SSKVgrwhzus&list=PLNcg_FV9n7qZY_2eAtUzEUulNjTJRE
 >Rmk: Returns "N rows affected"
 
 3. **DQL (Data Query Language)**: read data
-	- SELECT: query/retrieve data
+	- [[SELECT FROM|SELECT]]: query/retrieve data
 >Rmk: Returns result grids
