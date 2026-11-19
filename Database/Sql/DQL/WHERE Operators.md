@@ -1,11 +1,12 @@
 #db #sql[[WHERE]]
 https://www.youtube.com/watch?v=SSKVgrwhzus&list=PLNcg_FV9n7qZY_2eAtUzEUulNjTJREhQe
 
-[[#1. Comparison Operators]]
-[[#2. Logical Operators]]
-[[#3. Range Operator]]
-[[#4. Membership Operator]]
-[[#5. Search Operator]]
+Types:
+	[[#1. Comparison Operators]]
+	[[#2. Logical Operators]]
+	[[#3. Range Operator]]
+	[[#4. Membership Operator]]
+	[[#5. Search Operator]]
 ## 1. Comparison Operators
 
 Filter rows by comparing values: condition = `expression1 operator expression2`.

@@ -1,6 +1,6 @@
 #db #theory
 https://www.youtube.com/watch?v=SSKVgrwhzus&list=PLNcg_FV9n7qZY_2eAtUzEUulNjTJREhQe
-## SQL
+## [[SQL]]
 
 1 **Relational**: tables, columns, rows, relationships
 - MS SQL Server, MySQL, PostgreSQL

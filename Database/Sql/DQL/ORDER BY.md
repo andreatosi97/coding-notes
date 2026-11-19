@@ -3,10 +3,13 @@ https://www.youtube.com/watch?v=SSKVgrwhzus&list=PLNcg_FV9n7qZY_2eAtUzEUulNjTJRE
 
 Syntax:
 ```sql
-SELECT col1, ..., colN FROM table_name ORDER BY colX ASC; -- or DESC
+SELECT col1, ..., colN FROM table_name ORDER BY colY or idxY ASC; -- or DESC
 ```
 
->Rmk: ASC is the default if omitted, but always specify explicitly for clarity
+>Rmk: 
+>	1. Can use ==index positional reference==
+>	2. ASC is the default if omitted, but always specify explicitly for clarity
+
 ### Nested sorting
 
 ```sql
