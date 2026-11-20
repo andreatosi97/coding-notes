@@ -7,6 +7,7 @@ Types:
 	[[#3. Range Operator]]
 	[[#4. Membership Operator]]
 	[[#5. Search Operator]]
+
 ## 1. Comparison Operators
 
 Filter rows by comparing values: condition = `expression1 operator expression2`.
