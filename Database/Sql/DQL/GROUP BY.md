@@ -11,8 +11,8 @@ GROUP BY FUNCT(category_col1) or idx1, ...;
 ```
 >Rmk: 
 >	1. Can use ==index positional reference==
->	2. Common aggregate functions: `SUM`, `COUNT`, `AVG`, `MIN`, `MAX`
->	3. Can use ==aliases via `AS`== for naming aggregated `value_col` (name exists only in the query and its result). Ex: `SUM(score) AS total_score`
+>	2. Common aggregate functions: `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`
+>	3. Can use ==aliases via `AS`== for naming aggregated `AGG_FUNC1(value_col1)` (name exists only in the query and its result). Ex: `SUM(score) AS total_score`
 
 **Rules:**
 - ==Non-aggregated columns== (`FUNCT(category_col1)`) ==must appear in GROUP BY exactly how they are in SELECT==

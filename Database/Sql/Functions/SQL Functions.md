@@ -16,4 +16,5 @@ Single-row:
 
 Multiple-row:
 
-1.
+1. [[GROUP BY|Aggregate Functions]]
+2. [[Window Functions]]
