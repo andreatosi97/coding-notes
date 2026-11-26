@@ -10,7 +10,7 @@
 - [[API]]
 - [[REST]]
 
-## Protocol
+## Protocols
 Two protocols when computers send info between them:
 - [[IP]]
 - [[TCP]]
@@ -18,5 +18,5 @@ Two protocols when computers send info between them:
 [[HTTP]]
 
 ## Cmds
-- curl = Connect URl: cmd to simulate an [[HTTP]] request (= [[Browser|browser]] without GUI)
+- cURL = Client URL: cmd to simulate an [[HTTP]] request (= [[Browser|browser]] without GUI)
 - http-server (installed w/ npm): starts a local web server that serves content (static files = not dynamically created)
