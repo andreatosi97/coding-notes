@@ -6,6 +6,9 @@ Software which is ==both a [[Server]] and a relational [[DBMS]]==
 
 Its [[JDBC]] Driver: `org.postgresql.Driver` from `org.postgresql:postgresql` jar (runtime scope).
 Its JDBC URL: `jdbc:postgresql://host:port/dbname`
+
+Access Control: everything is a [[Postgres Access Control|role]].
+
 ## psql
 
 PostgreSQL command-line client: connect to Postgres DB, run SQL and see results in terminal.

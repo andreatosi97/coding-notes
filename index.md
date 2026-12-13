@@ -108,6 +108,13 @@ Catalog of all wiki pages. Organized by folder → tag.
 
 ---
 
+## Database/Security ( #db #postgres #sql #theory)
+
+- [[Database/Security/DB Access Control]] — Postgres roles: user = role w/ LOGIN, group = role w/o LOGIN; isolated DB creation (CREATE USER + CREATE DATABASE OWNER + REVOKE CONNECT FROM PUBLIC)
+- [[Database/Security/Postgres Access Control]] — General DB privilege/role/user/group concepts; cross-DB comparison table (Postgres, MySQL, Oracle, SQL Server); NoSQL note
+
+---
+
 ## Tags Index
 
 #def #web #theory #prog-lang #tool #spring #maven #java #db
