@@ -1,9 +1,9 @@
 #java #db
 
-Java object that provides and manages connections to your database ($\in$ the not renamed ==`javax.sql` package in `java.sql`module==, so it's part of [[JDBC]]). 
+Java interface that provides and manages connections to your database ($\in$ the not renamed ==`javax.sql` package in `java.sql`module==, so it's part of [[JDBC]]). 
 Opening DB connection is slow (network, auth, handshake) => don't open new one per query, ==use pool==.
 
->Rmk: `spring.datasource.*` properties configure DataSource.
+>Rmk: `spring.datasource.*` properties to configure DataSource.
 
 ### HikariCP
 

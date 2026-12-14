@@ -2,7 +2,8 @@
 
 Jakarta Persistence API: [[Java Specification]] (interfaces + annotations + rules) for ORM (Object-Relational Mapping), meaning java objects ↔ tables mapping (fields ↔ columns). It also manage connection and generate queries.
 
-==1== We don't have to open connection from `DataSource`, write SQL, bind params, loop ResultSet, map columns to fields, close resources, handle `SQLException`: it's done by JPA impls. ==2== But still needs DAO per entity, repeating CRUD meths for every entity (=> [[Spring Data JPA]] to remove DAO impl in favour of `Repository` interface, `EntityManager` setup, ...).
+==1== We don't have to open connection from `DataSource`, write SQL, bind params, loop ResultSet, map columns to fields, close resources, handle `SQLException`: it's done by JPA impls. 
+==2== But still needs DAO per entity, repeating CRUD meths for every entity (=> [[Spring Data JPA]] to remove DAO impl in favour of `Repository` interface, `EntityManager` setup, ...).
 
 >Rmk:  DAO = Data Access Object: class that hold all DB code/meths for one entity = old Repository
 
