@@ -31,7 +31,7 @@ spring:
     driver-class-name: org.postgresql.Driver
 ```
 
->Rmk: No `spring.datasource.url` and no embedded DB on classpath (like H2) => fails at first step. But if H2/HSQL/Derby on classpath and no URL => Boot auto-create in-memory DB instead. 
+>Rmk: No `spring.datasource.url` and no [[In-Memory DB|embedded DB]] on classpath (like H2) => fails at first step. But if [[In-Memory DB#Ex H2|H2]]/HSQL/Derby on classpath and no URL => Boot auto-create in-memory DB instead. 
 
 ## Configuration
 
